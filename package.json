@@ -1,0 +1,13 @@
+{
+  "name": "medad-alghaim-bot",
+  "version": "1.0.0",
+  "description": "Telegram AI Bot for Medad Alghaim",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "openai": "^4.77.0"
+  }
+}
